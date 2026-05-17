@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    @apply h-full w-full bg-gray-50 text-gray-900 overflow-hidden;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 3px;
+  }
+}
+
+/* Modal overlay */
+.modal-overlay {
+  @apply fixed inset-0 bg-black/50 flex items-center justify-center z-50;
+}
+
+/* Stage panel colors */
+.stage-1 { @apply bg-stage1-bg text-stage1-text; }
+.stage-2 { @apply bg-stage2-bg text-stage2-text; }
+.stage-3 { @apply bg-stage3-bg text-stage3-text; }
+.stage-4 { @apply bg-stage4-bg text-stage4-text; }
+.stage-5 { @apply bg-stage5-bg text-stage5-text; }
+.stage-6 { @apply bg-stage6-bg text-stage6-text; }
+.stage-7 { @apply bg-stage7-bg text-stage7-text; }
